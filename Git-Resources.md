@@ -1,4 +1,4 @@
-The Official Git Site
+# **The Official Git Site**
 
 The [Git homepage](https://git-scm.com/) offers a search through all Git commands and Git binary downloads for all supported platforms.
 
