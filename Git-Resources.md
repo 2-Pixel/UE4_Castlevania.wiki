@@ -1,4 +1,5 @@
-# **The Official Git Site** (...Note: the following is a direct copy from [here](https://help.github.com/articles/good-resources-for-learning-git-and-github/))
+# **The Official Git Site**
+(...Note: the following is a direct copy from [here](https://help.github.com/articles/good-resources-for-learning-git-and-github/))
 
 The [Git homepage](https://git-scm.com/) offers a search through all Git commands and Git binary downloads for all supported platforms.
 
