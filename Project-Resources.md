@@ -1,9 +1,9 @@
 ### **Tools**
 
--Unreal Engine 4
--GitHub
--3DS Max
--...
+- Unreal Engine 4
+- GitHub
+- 3DS Max
+- ...
 
 ### **Additional Resources**
 
