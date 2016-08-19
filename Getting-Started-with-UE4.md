@@ -1,0 +1,1 @@
+Get started with the engine by [installing Unreal Engine 4](https://docs.unrealengine.com/latest/INT/GettingStarted/Installation/).
