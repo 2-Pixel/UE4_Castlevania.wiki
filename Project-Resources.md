@@ -7,4 +7,4 @@
 
 ### **Additional Resources**
 
-[Link to a walkthrough of the source material](https://www.youtube.com/watch?v=XJx1azJTUz0)
+- [Link to a walkthrough of the source material](https://www.youtube.com/watch?v=XJx1azJTUz0)
